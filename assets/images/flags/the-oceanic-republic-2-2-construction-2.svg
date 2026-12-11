@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="170 170 600 700">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker>
+<clipPath id="flag"><rect x="200.00" y="200.00" width="528.00" height="576.00"/></clipPath>
+</defs>
+<rect x="200" y="200.0" width="528.0" height="576.0" fill="#ccd6dd"/>
+<g clip-path="url(#flag)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<path d="M200.00,776.00 L200.00,264.00 A512.00,512.00 0 0 1 304.00,274.67 L304.00,776.00 Z" fill="#ccf0f0"/>
+<path d="M336.00,776.00 L336.00,282.39 A512.00,512.00 0 0 1 440.00,323.73 L440.00,776.00 Z" fill="#fff"/>
+<path d="M472.00,776.00 L472.00,342.23 A512.00,512.00 0 0 1 576.00,428.48 L576.00,776.00 Z" fill="#fff"/>
+<path d="M608.00,776.00 L608.00,466.68 A512.00,512.00 0 0 1 712.00,776.00 L712.00,776.00 Z" fill="#fff"/>
+</g>
+<polyline points="200,200.0 200,776.0 728.0,776.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="200.00" y1="784.00" x2="200.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="304.00" y1="784.00" x2="304.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="336.00" y1="784.00" x2="336.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="440.00" y1="784.00" x2="440.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="472.00" y1="784.00" x2="472.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="576.00" y1="784.00" x2="576.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="608.00" y1="784.00" x2="608.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="712.00" y1="784.00" x2="712.00" y2="836.00" stroke="#222" stroke-width="1.0"/>
+<line x1="200.00" y1="822.00" x2="304.00" y2="822.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="252.0" y="812.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 252.0 812.0)">1.3</text>
+<line x1="336.00" y1="822.00" x2="440.00" y2="822.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="388.0" y="812.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 388.0 812.0)">1.3</text>
+<line x1="472.00" y1="822.00" x2="576.00" y2="822.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="524.0" y="812.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 524.0 812.0)">1.3</text>
+<line x1="608.00" y1="822.00" x2="712.00" y2="822.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="660.0" y="812.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 660.0 812.0)">1.3</text>
+<line x1="280.00" y1="716.00" x2="304.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="396.00" y1="716.00" x2="336.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="304.00" y1="716.00" x2="336.00" y2="716.00" stroke="#222" stroke-width="1.0"/>
+<text x="372.0" y="706.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 372.0 706.0)">0.4</text>
+<line x1="416.00" y1="716.00" x2="440.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="532.00" y1="716.00" x2="472.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="440.00" y1="716.00" x2="472.00" y2="716.00" stroke="#222" stroke-width="1.0"/>
+<text x="508.0" y="706.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 508.0 706.0)">0.4</text>
+<line x1="552.00" y1="716.00" x2="576.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="668.00" y1="716.00" x2="608.00" y2="716.00" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<line x1="576.00" y1="716.00" x2="608.00" y2="716.00" stroke="#222" stroke-width="1.0"/>
+<text x="644.0" y="706.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 644.0 706.0)">0.4</text>
+<line x1="200.00" y1="776.00" x2="388.00" y2="299.76" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<polyline points="388.00,299.76 405.62,255.12 469.62,255.12" fill="none" stroke="#222" stroke-width="1.0"/>
+<text x="437.6" y="247.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 437.6 247.1)">R6.4</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="460" viewBox="90 50 500 460">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker>
+<clipPath id="flag"><rect x="0.00" y="0.00" width="1.00" height="1.00"/></clipPath>
+</defs>
+<polygon points="300.00,135.00 265.83,217.50 183.33,183.33 217.50,265.83 135.00,300.00 217.50,334.17 183.33,416.67 265.83,382.50 300.00,465.00 334.17,382.50 416.67,416.67 382.50,334.17 465.00,300.00 382.50,265.83 416.67,183.33 334.17,217.50" fill="#fff" stroke="#222" stroke-width="2.4" stroke-linejoin="miter"/>
+<circle cx="300" cy="300" r="165.0" fill="none" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="111.00" y1="300.00" x2="489.00" y2="300.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="300.00" y1="75.00" x2="300.00" y2="489.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="300.00" y1="300.00" x2="459.10" y2="140.90" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="288.52" y1="107.28" x2="428.15" y2="444.39" stroke="#222" stroke-width="1.0" stroke-dasharray="6 4"/>
+<path d="M300.00,99.00 A201.00,201.00 0 0 1 442.13,157.87" fill="none" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="386.9" y="100.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 386.9 100.3)">45°</text>
+<polyline points="549.25,384.19 503.25,384.19 452.44,363.14" fill="none" stroke="#222" stroke-width="1.0" marker-end="url(#arr)"/>
+<text x="526.3" y="376.2" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 526.3 376.2)">⌀3</text>
+</svg>

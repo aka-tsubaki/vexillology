@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="20 120 760 760"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker><mask id="knock" maskUnits="userSpaceOnUse" x="20" y="120" width="760" height="760"><rect x="20" y="120" width="760" height="760" fill="#fff"/><rect x="162.9" y="553.2" width="41.6" height="31.1" transform="rotate(-22.50 183.7 578.8)" fill="#000"/><rect x="466.4" y="575.8" width="50.0" height="31.1" transform="rotate(0.00 491.4 601.4)" fill="#000"/></mask></defs><rect x="20" y="120" width="760" height="760" fill="#fff"/>
+<g mask="url(#knock)">
+<path d="M550.00,562.13 L612.13,712.13 L462.13,650.00 L400.00,800.00 L337.87,650.00 L187.87,712.13 L250.00,562.13 L100.00,500.00 L250.00,437.87 L187.87,287.87 L337.87,350.00 L400.00,200.00 L462.13,350.00 L612.13,287.87 L550.00,437.87 L700.00,500.00 L550.00,562.13 Z" fill="#fff" stroke="#222" stroke-width="2.4" stroke-linejoin="miter"/>
+<line x1="40.00" y1="500.00" x2="760.00" y2="500.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="400.00" y1="140.00" x2="400.00" y2="860.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<circle cx="400.00" cy="500.00" r="300.00" fill="none" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="677.16" y1="385.19" x2="122.84" y2="614.81" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M496.65,664.30 A125.00,125.00 0 0 1 564.30,596.65" fill="none" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+</g>
+<text x="183.7" y="578.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-22.50 183.7 578.8)">⌀6</text>
+<text x="491.4" y="601.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 491.4 601.4)">45°</text></svg>

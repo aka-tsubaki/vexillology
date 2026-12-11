@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="736" viewBox="66 210 1070 736">
+<defs><clipPath id="flag"><rect x="200" y="330" width="800" height="480"/></clipPath>
+<mask id="out"><rect width="1200" height="1200" fill="#fff"/><polygon points="756.79,570.00 678.39,602.47 710.87,680.87 632.47,648.39 600.00,726.79 567.53,648.39 489.13,680.87 521.61,602.47 443.21,570.00 521.61,537.53 489.13,459.13 567.53,491.61 600.00,413.21 632.47,491.61 710.87,459.13 678.39,537.53" fill="#000"/></mask>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<rect x="66" y="210" width="1070" height="736" fill="#fff"/>
+<g clip-path="url(#flag)">
+<rect x="-800" y="-60.0" width="1600" height="120" fill="#f0cdd3" transform="translate(600.0,570.0) rotate(22.5)"/>
+<rect x="-800" y="-60.0" width="1600" height="120" fill="#f0cdd3" transform="translate(600.0,570.0) rotate(67.5)"/>
+<rect x="-800" y="-60.0" width="1600" height="120" fill="#f0cdd3" transform="translate(600.0,570.0) rotate(112.5)"/>
+<rect x="-800" y="-60.0" width="1600" height="120" fill="#f0cdd3" transform="translate(600.0,570.0) rotate(157.5)"/>
+<polygon points="756.79,570.00 678.39,602.47 710.87,680.87 632.47,648.39 600.00,726.79 567.53,648.39 489.13,680.87 521.61,602.47 443.21,570.00 521.61,537.53 489.13,459.13 567.53,491.61 600.00,413.21 632.47,491.61 710.87,459.13 678.39,537.53" fill="#fff"/>
+<g stroke="#222" stroke-width="2.4" mask="url(#out)"><line x1="-800" y1="-60.0" x2="800" y2="-60.0" transform="translate(600.0,570.0) rotate(22.5)"/><line x1="-800" y1="60.0" x2="800" y2="60.0" transform="translate(600.0,570.0) rotate(22.5)"/><line x1="-800" y1="-60.0" x2="800" y2="-60.0" transform="translate(600.0,570.0) rotate(67.5)"/><line x1="-800" y1="60.0" x2="800" y2="60.0" transform="translate(600.0,570.0) rotate(67.5)"/><line x1="-800" y1="-60.0" x2="800" y2="-60.0" transform="translate(600.0,570.0) rotate(112.5)"/><line x1="-800" y1="60.0" x2="800" y2="60.0" transform="translate(600.0,570.0) rotate(112.5)"/><line x1="-800" y1="-60.0" x2="800" y2="-60.0" transform="translate(600.0,570.0) rotate(157.5)"/><line x1="-800" y1="60.0" x2="800" y2="60.0" transform="translate(600.0,570.0) rotate(157.5)"/></g>
+<polygon points="756.79,570.00 678.39,602.47 710.87,680.87 632.47,648.39 600.00,726.79 567.53,648.39 489.13,680.87 521.61,602.47 443.21,570.00 521.61,537.53 489.13,459.13 567.53,491.61 600.00,413.21 632.47,491.61 710.87,459.13 678.39,537.53" fill="none" stroke="#222" stroke-width="2.4" stroke-linejoin="miter"/></g>
+<rect x="200" y="330" width="800" height="480" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="132.00" y1="570.00" x2="1020.00" y2="570.00" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="600.00" y1="230.00" x2="600.00" y2="830.00" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="200.00" y1="818.00" x2="200.00" y2="926.00" stroke="#222" stroke-width="1" />
+<line x1="1000.00" y1="818.00" x2="1000.00" y2="926.00" stroke="#222" stroke-width="1" />
+<line x1="200.00" y1="910.00" x2="1000.00" y2="910.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="600.0" y="898.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0 600.0 898.0)">20</text>
+<line x1="1008.00" y1="330.00" x2="1116.00" y2="330.00" stroke="#222" stroke-width="1" />
+<line x1="1008.00" y1="810.00" x2="1116.00" y2="810.00" stroke="#222" stroke-width="1" />
+<line x1="1100.00" y1="330.00" x2="1100.00" y2="810.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="1088.0" y="570.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 1088.0 570.0)">12</text>
+<line x1="889.04" y1="624.78" x2="843.12" y2="735.65" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="855.0" y="675.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-67.5 855.0 675.6)">3</text>
+<line x1="621.10" y1="362.26" x2="731.97" y2="408.19" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="680.4" y="376.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(22.5 680.4 376.0)">3</text>
+<line x1="562.47" y1="322.61" x2="531.12" y2="246.91" stroke="#222" stroke-width="1" />
+<path d="M600.00,253.21 A160.0,160.0 0 0 0 538.77,265.39" fill="none" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="524.8" y="275.4" text-anchor="end" font-family="Times New Roman, serif" font-size="30" fill="#111">22.5°</text>
+<line x1="192.61" y1="673.80" x2="158.66" y2="687.87" stroke="#222" stroke-width="1" />
+<path d="M155.21,570.00 A288.0,288.0 0 0 0 177.14,680.21" fill="none" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="150.7" y="636.2" text-anchor="end" font-family="Times New Roman, serif" font-size="30" fill="#111">22.5°</text>
+</svg>
