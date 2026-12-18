@@ -1,0 +1,26 @@
+{
+ "wave": {
+  "exposure": 1,
+  "envIntensity": 0.55,
+  "lightAz": -30,
+  "lightEl": 40,
+  "roughness": 0.6,
+  "sheen": 0.6
+ },
+ "banner": {
+  "exposure": 1,
+  "envIntensity": 0.55,
+  "lightAz": 50,
+  "lightEl": 30,
+  "roughness": 0.82,
+  "sheen": 0.35
+ },
+ "indoor": {
+  "exposure": 1,
+  "envIntensity": 0.55,
+  "lightAz": -30,
+  "lightEl": 40,
+  "roughness": 0.6,
+  "sheen": 0.6
+ }
+}

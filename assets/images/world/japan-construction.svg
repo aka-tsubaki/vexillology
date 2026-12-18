@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="929" height="687" viewBox="-35 -118 929 687">
+<defs><clipPath id="flag"><rect x="0.00" y="0.00" width="800" height="533.33"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(53.333333)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="0" width="15" height="10" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<circle cx="7.5" cy="5" r="3" fill="#f0c7d1" vector-effect="non-scaling-stroke"/>
+</g></g>
+<rect width="800" height="533.33" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="400.00" y1="-21.33" x2="400.00" y2="554.67" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="-21.33" y1="266.67" x2="810.67" y2="266.67" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="0.00" y1="-8.00" x2="0.00" y2="-80.00" stroke="#222" stroke-width="1"/>
+<line x1="800.00" y1="-8.00" x2="800.00" y2="-80.00" stroke="#222" stroke-width="1"/>
+<line x1="0.00" y1="-64.00" x2="800.00" y2="-64.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="400.0" y="-74.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">15</text>
+<line x1="808.00" y1="0.00" x2="880.00" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="808.00" y1="533.33" x2="880.00" y2="533.33" stroke="#222" stroke-width="1"/>
+<line x1="864.00" y1="0.00" x2="864.00" y2="533.33" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="854.0" y="266.7" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 854.0 266.7)">10</text>
+<line x1="555.56" y1="111.10" x2="513.14" y2="153.53" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="555.56" y1="111.10" x2="595.56" y2="111.10" stroke="#222" stroke-width="1"/>
+<text x="575.6" y="101.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">⌀6</text>
+</svg>

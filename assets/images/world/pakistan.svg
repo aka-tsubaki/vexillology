@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 60 40">
+<rect x="0" y="0" width="60" height="40" fill="#ffffff"/>
+<rect x="15" y="0" width="45" height="40" fill="#01411c"/>
+<path d="M4.8541,-10.9744 A12,12 0 1 0 4.8541,10.9744 A11,11 0 1 1 4.8541,-10.9744 z" transform="rotate(-41.6335 37.5 20) translate(37.5 20)" fill="#ffffff"/>
+<polygon points="12.0000,0.0000 9.2361,0.8981 9.2361,3.8042 7.5279,1.4531 4.7639,2.3511 6.4721,0.0000 4.7639,-2.3511 7.5279,-1.4531 9.2361,-3.8042 9.2361,-0.8981" transform="rotate(-41.6335 37.5 20) translate(37.5 20)" fill="#ffffff"/>
+</svg>

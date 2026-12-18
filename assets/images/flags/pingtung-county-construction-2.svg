@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="-380 -380 760 760"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker><mask id="knock" maskUnits="userSpaceOnUse" x="-380" y="-380" width="760" height="760"><rect x="-380" y="-380" width="760" height="760" fill="#fff"/><rect x="-126.8" y="-73.4" width="23.0" height="31.1" transform="rotate(-67.50 -115.3 -47.8)" fill="#000"/><rect x="66.4" y="75.8" width="50.0" height="31.1" transform="rotate(0.00 91.4 101.4)" fill="#000"/></mask></defs><rect x="-380" y="-380" width="760" height="760" fill="#fff"/>
+<g mask="url(#knock)">
+<polygon points="300.00,0.00 150.00,62.13 212.13,212.13 62.13,150.00 0.00,300.00 -62.13,150.00 -212.13,212.13 -150.00,62.13 -300.00,0.00 -150.00,-62.13 -212.13,-212.13 -62.13,-150.00 -0.00,-300.00 62.13,-150.00 212.13,-212.13 150.00,-62.13" fill="#fff" stroke="#222" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10"/>
+<line x1="-360.00" y1="0.00" x2="360.00" y2="0.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="0.00" y1="-360.00" x2="0.00" y2="360.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="-150.00" y1="62.13" x2="-62.13" y2="-150.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M96.65,164.30 A125.00,125.00 0 0 1 164.30,96.65" fill="none" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+</g>
+<text x="-115.3" y="-47.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-67.50 -115.3 -47.8)">6</text>
+<text x="91.4" y="101.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 91.4 101.4)">45°</text></svg>

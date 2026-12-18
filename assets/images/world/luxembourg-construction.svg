@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="604" viewBox="-110 -110 1004 604">
+<defs><clipPath id="flag"><rect x="0.00" y="0.00" width="800" height="480.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(160.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="0" width="5" height="3" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<rect x="0" y="0" width="5" height="1" fill="#fbd2d5" vector-effect="non-scaling-stroke"/>
+<rect x="0" y="2" width="5" height="1" fill="#c7ebf8" vector-effect="non-scaling-stroke"/>
+</g></g>
+<rect width="800" height="480.00" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="0.00" y1="-8.00" x2="0.00" y2="-72.00" stroke="#222" stroke-width="1"/>
+<line x1="800.00" y1="-8.00" x2="800.00" y2="-72.00" stroke="#222" stroke-width="1"/>
+<line x1="0.00" y1="-56.00" x2="800.00" y2="-56.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="400.0" y="-66.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">5</text>
+<line x1="-8.00" y1="0.00" x2="-72.00" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="160.00" x2="-72.00" y2="160.00" stroke="#222" stroke-width="1"/>
+<line x1="-56.00" y1="0.00" x2="-56.00" y2="160.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-66.0" y="80.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -66.0 80.0)">1</text>
+<line x1="-8.00" y1="160.00" x2="-72.00" y2="160.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="320.00" x2="-72.00" y2="320.00" stroke="#222" stroke-width="1"/>
+<line x1="-56.00" y1="160.00" x2="-56.00" y2="320.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-66.0" y="240.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -66.0 240.0)">1</text>
+<line x1="-8.00" y1="320.00" x2="-72.00" y2="320.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="480.00" x2="-72.00" y2="480.00" stroke="#222" stroke-width="1"/>
+<line x1="-56.00" y1="320.00" x2="-56.00" y2="480.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-66.0" y="400.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -66.0 400.0)">1</text>
+<line x1="808.00" y1="0.00" x2="880.00" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="808.00" y1="480.00" x2="880.00" y2="480.00" stroke="#222" stroke-width="1"/>
+<line x1="864.00" y1="0.00" x2="864.00" y2="480.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="854.0" y="240.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 854.0 240.0)">3</text>
+</svg>

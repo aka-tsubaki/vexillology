@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="439" viewBox="-14 160 388 439">
+<defs><clipPath id="flag"><rect x="0.00" y="225.00" width="360" height="360.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(45.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<polygon points="2.7816,6.2586 4.2390,7.8793 6.2307,6.9941 5.1397,8.8810 6.5971,10.5017 4.4654,10.0471 3.3743,11.9340 3.1479,9.7662 1.0162,9.3116 3.0080,8.4264" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+</g></g>
+<circle cx="180.00" cy="405.00" r="135.00" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="7 5"/>
+<line x1="220.67" y1="214.29" x2="208.15" y2="272.97" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="220.67" y1="214.29" x2="260.67" y2="214.29" stroke="#222" stroke-width="1"/>
+<text x="240.7" y="204.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">R3</text>
+</svg>

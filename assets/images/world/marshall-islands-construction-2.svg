@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="784" viewBox="11 -65 708 784">
+<defs><clipPath id="flag"><rect x="25.12" y="25.12" width="680" height="680.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(4.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<polygon points="168.7790,91.2790 115.5694,94.4769 144.8879,105.6435 113.9141,100.6548 139.3434,119.0290 110.7162,106.1937 130.5235,130.5235 106.1937,110.7162 119.0290,139.3434 100.6548,113.9141 105.6435,144.8879 94.4769,115.5694 91.2790,168.7790 88.0811,115.5694 76.9146,144.8879 81.9033,113.9141 63.5290,139.3434 76.3644,110.7162 52.0346,130.5235 71.8419,106.1937 43.2146,119.0290 68.6440,100.6548 37.6701,105.6435 66.9886,94.4769 13.7790,91.2790 66.9886,88.0811 37.6701,76.9146 68.6440,81.9033 43.2146,63.5290 71.8419,76.3644 52.0346,52.0346 76.3644,71.8419 63.5290,43.2146 81.9033,68.6440 76.9146,37.6701 88.0811,66.9886 91.2790,13.7790 94.4769,66.9886 105.6435,37.6701 100.6548,68.6440 119.0290,43.2146 106.1937,71.8419 130.5235,52.0346 110.7162,76.3644 139.3434,63.5290 113.9141,81.9033 144.8879,76.9146 115.5694,88.0811" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+</g></g>
+<line x1="55.12" y1="357.12" x2="55.12" y2="-26.88" stroke="#222" stroke-width="1"/>
+<line x1="675.12" y1="357.12" x2="675.12" y2="-26.88" stroke="#222" stroke-width="1"/>
+<line x1="55.12" y1="-10.88" x2="675.12" y2="-10.88" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="365.1" y="-20.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">155</text>
+<circle cx="365.12" cy="365.12" r="222.00" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="7 5"/>
+<line x1="588.84" y1="536.79" x2="541.24" y2="500.26" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="588.84" y1="536.79" x2="658.84" y2="536.79" stroke="#222" stroke-width="1"/>
+<text x="623.8" y="526.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">⌀111</text>
+<circle cx="365.12" cy="365.12" r="98.00" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="7 5"/>
+<line x1="406.69" y1="389.12" x2="449.99" y2="414.12" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="406.69" y1="389.12" x2="351.69" y2="389.12" stroke="#222" stroke-width="1"/>
+<text x="379.2" y="379.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">⌀49</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="578" viewBox="286 586 628 578">
+<defs><clipPath id="flag"><rect x="300.00" y="600.00" width="600" height="550.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(50.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="11" width="48" height="2" fill="#fff3d1" vector-effect="non-scaling-stroke"/>
+<polygon points="12.0000,13.0000 12.5176,15.0681 14.0000,13.5359 13.4142,15.5858 15.4641,15.0000 13.9319,16.4824 16.0000,17.0000 13.9319,17.5176 15.4641,19.0000 13.4142,18.4142 14.0000,20.4641 12.5176,18.9319 12.0000,21.0000 11.4824,18.9319 10.0000,20.4641 10.5858,18.4142 8.5359,19.0000 10.0681,17.5176 8.0000,17.0000 10.0681,16.4824 8.5359,15.0000 10.5858,15.5858 10.0000,13.5359 11.4824,15.0681" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+</g></g>
+<circle cx="600.00" cy="850.00" r="200.00" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="7 5"/>
+<line x1="416.15" y1="1033.85" x2="458.58" y2="991.42" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="416.15" y1="1033.85" x2="376.15" y2="1033.85" stroke="#222" stroke-width="1"/>
+<text x="396.2" y="1023.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">⌀8</text>
+<circle cx="600.00" cy="850.00" r="100.00" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="7 5"/>
+<line x1="643.30" y1="875.00" x2="686.60" y2="900.00" stroke="#222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="643.30" y1="875.00" x2="603.30" y2="875.00" stroke="#222" stroke-width="1"/>
+<text x="623.3" y="865.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">⌀4</text>
+</svg>

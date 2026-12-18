@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="800" viewBox="-380 -380 760 800"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<rect x="-380" y="-380" width="760" height="800" fill="#fff"/>
+<polygon points="0.00,-300.00 62.13,-150.00 212.13,-212.13 150.00,-62.13 300.00,-0.00 150.00,62.13 212.13,212.13 62.13,150.00 0.00,300.00 -62.13,150.00 -212.13,212.13 -150.00,62.13 -300.00,0.00 -150.00,-62.13 -212.13,-212.13 -62.13,-150.00" fill="#fff" stroke="#222" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10"/>
+<line x1="-360.00" y1="0.00" x2="360.00" y2="0.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="0.00" y1="-360.00" x2="0.00" y2="340.00" stroke="#222" stroke-width="1.0" stroke-dasharray="20 4 3 4"/>
+<line x1="-300.00" y1="8.00" x2="-300.00" y2="404.00" stroke="#222" stroke-width="1.0"/>
+<line x1="300.00" y1="8.00" x2="300.00" y2="404.00" stroke="#222" stroke-width="1.0"/>
+<line x1="-300.00" y1="390.00" x2="300.00" y2="390.00" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="0.0" y="380.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 0.0 380.0)">15</text>
+<path d="M164.30,96.65 A125.00,125.00 0 0 0 96.65,164.30" fill="none" stroke="#222" stroke-width="1.0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="91.4" y="101.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(0.00 91.4 101.4)">45°</text></svg>

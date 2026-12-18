@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="764" height="448" viewBox="-90 3316 764 448">
+<defs><clipPath id="flag"><rect x="0.00" y="3330.00" width="660" height="420.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(15.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="0" width="475" height="250" fill="#c7d3e7" vector-effect="non-scaling-stroke"/>
+<polygon points="0.0000,238.0000 475.0000,4.0000 475.0000,53.0000 0.0000,242.0000" fill="#f8e1c7" vector-effect="non-scaling-stroke"/>
+<polygon points="0.0000,242.0000 475.0000,53.0000 475.0000,102.0000 0.0000,246.0000" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+</g></g>
+<line x1="-8.00" y1="3570.00" x2="-52.00" y2="3570.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="3630.00" x2="-52.00" y2="3630.00" stroke="#222" stroke-width="1"/>
+<line x1="-36.00" y1="3570.00" x2="-36.00" y2="3630.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-46.0" y="3600.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -46.0 3600.0)">4</text>
+<line x1="-8.00" y1="3630.00" x2="-52.00" y2="3630.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="3690.00" x2="-52.00" y2="3690.00" stroke="#222" stroke-width="1"/>
+<line x1="-36.00" y1="3630.00" x2="-36.00" y2="3690.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-46.0" y="3660.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -46.0 3660.0)">4</text>
+<line x1="-8.00" y1="3690.00" x2="-52.00" y2="3690.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="3750.00" x2="-52.00" y2="3750.00" stroke="#222" stroke-width="1"/>
+<line x1="-36.00" y1="3690.00" x2="-36.00" y2="3750.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-46.0" y="3720.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -46.0 3720.0)">4</text>
+</svg>
