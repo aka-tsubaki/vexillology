@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="541" viewBox="-87 -127 964 541">
+<defs><clipPath id="flag"><rect x="0.00" y="0.00" width="800" height="400.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(6.666667)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="0" width="120" height="60" fill="#dceff9" vector-effect="non-scaling-stroke"/>
+<rect x="0" y="0" width="60" height="30" fill="#c7cede" vector-effect="non-scaling-stroke"/>
+<polygon points="0.0000,0.0000 6.7082,0.0000 60.0000,26.6459 60.0000,30.0000 53.2918,30.0000 0.0000,3.3541" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<polygon points="60.0000,0.0000 53.2918,0.0000 0.0000,26.6459 0.0000,30.0000 6.7082,30.0000 60.0000,3.3541" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<polygon points="0.0000,0.0000 30.0000,15.0000 30.0000,17.2361 0.0000,2.2361" fill="#f3cad1" vector-effect="non-scaling-stroke"/>
+<polygon points="30.0000,15.0000 60.0000,30.0000 60.0000,27.7639 30.0000,12.7639" fill="#f3cad1" vector-effect="non-scaling-stroke"/>
+<polygon points="30.0000,15.0000 0.0000,30.0000 4.4721,30.0000 30.0000,17.2361" fill="#f3cad1" vector-effect="non-scaling-stroke"/>
+<polygon points="30.0000,15.0000 60.0000,0.0000 55.5279,0.0000 30.0000,12.7639" fill="#f3cad1" vector-effect="non-scaling-stroke"/>
+<polygon points="25.0000,0.0000 35.0000,0.0000 35.0000,10.0000 60.0000,10.0000 60.0000,20.0000 35.0000,20.0000 35.0000,30.0000 25.0000,30.0000 25.0000,20.0000 0.0000,20.0000 0.0000,10.0000 25.0000,10.0000" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<polygon points="27.0000,0.0000 33.0000,0.0000 33.0000,12.0000 60.0000,12.0000 60.0000,18.0000 33.0000,18.0000 33.0000,30.0000 27.0000,30.0000 27.0000,18.0000 0.0000,18.0000 0.0000,12.0000 27.0000,12.0000" fill="#f3cad1" vector-effect="non-scaling-stroke"/>
+</g></g>
+<rect width="800" height="400.00" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="0.00" y1="-8.00" x2="0.00" y2="-49.33" stroke="#222" stroke-width="1"/>
+<line x1="400.00" y1="-8.00" x2="400.00" y2="-49.33" stroke="#222" stroke-width="1"/>
+<line x1="0.00" y1="-33.33" x2="400.00" y2="-33.33" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="200.0" y="-43.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">60</text>
+<line x1="0.00" y1="-8.00" x2="0.00" y2="-89.33" stroke="#222" stroke-width="1"/>
+<line x1="800.00" y1="-8.00" x2="800.00" y2="-89.33" stroke="#222" stroke-width="1"/>
+<line x1="0.00" y1="-73.33" x2="800.00" y2="-73.33" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="400.0" y="-83.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">120</text>
+<line x1="-8.00" y1="0.00" x2="-49.33" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="-8.00" y1="200.00" x2="-49.33" y2="200.00" stroke="#222" stroke-width="1"/>
+<line x1="-33.33" y1="0.00" x2="-33.33" y2="200.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-43.3" y="100.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 -43.3 100.0)">30</text>
+<line x1="808.00" y1="0.00" x2="862.67" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="808.00" y1="400.00" x2="862.67" y2="400.00" stroke="#222" stroke-width="1"/>
+<line x1="846.67" y1="0.00" x2="846.67" y2="400.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="836.7" y="200.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 836.7 200.0)">60</text>
+</svg>

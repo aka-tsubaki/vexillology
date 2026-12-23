@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1074" height="853" viewBox="-14 -163 1074 853">
+<defs><clipPath id="flag"><rect x="0.00" y="0.00" width="910" height="676.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(52.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<circle cx="-9" cy="6.5" r="12" fill="#f4d1d4" vector-effect="non-scaling-stroke"/>
+<rect x="9" y="0.5" width="2" height="5.5" fill="#c7c7c7" vector-effect="non-scaling-stroke"/>
+<rect x="9" y="7" width="2" height="5.5" fill="#c7c7c7" vector-effect="non-scaling-stroke"/>
+<rect x="12" y="0.5" width="2" height="12" fill="#c7c7c7" vector-effect="non-scaling-stroke"/>
+<rect x="15" y="0.5" width="2" height="5.5" fill="#c7c7c7" vector-effect="non-scaling-stroke"/>
+<rect x="15" y="7" width="2" height="5.5" fill="#c7c7c7" vector-effect="non-scaling-stroke"/>
+</g></g>
+<line x1="0.00" y1="338.00" x2="904.80" y2="338.00" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="156.00" y1="330.00" x2="156.00" y2="26.00" stroke="#222" stroke-width="1"/>
+<line x1="156.00" y1="18.00" x2="156.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="468.00" y1="18.00" x2="468.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="156.00" y1="-46.80" x2="468.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="312.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">6</text>
+<line x1="468.00" y1="18.00" x2="468.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="572.00" y1="18.00" x2="572.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="468.00" y1="-46.80" x2="572.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="520.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">2</text>
+<line x1="572.00" y1="18.00" x2="572.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="624.00" y1="18.00" x2="624.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="572.00" y1="-46.80" x2="624.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="598.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">1</text>
+<line x1="624.00" y1="18.00" x2="624.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="728.00" y1="18.00" x2="728.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="624.00" y1="-46.80" x2="728.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="676.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">2</text>
+<line x1="728.00" y1="18.00" x2="728.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="780.00" y1="18.00" x2="780.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="728.00" y1="-46.80" x2="780.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="754.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">1</text>
+<line x1="780.00" y1="18.00" x2="780.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="884.00" y1="18.00" x2="884.00" y2="-62.80" stroke="#222" stroke-width="1"/>
+<line x1="780.00" y1="-46.80" x2="884.00" y2="-46.80" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="832.0" y="-56.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">2</text>
+<line x1="468.00" y1="18.00" x2="468.00" y2="-125.20" stroke="#222" stroke-width="1"/>
+<line x1="884.00" y1="18.00" x2="884.00" y2="-125.20" stroke="#222" stroke-width="1"/>
+<line x1="468.00" y1="-109.20" x2="884.00" y2="-109.20" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="676.0" y="-119.2" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">8</text>
+<line x1="892.00" y1="26.00" x2="983.20" y2="26.00" stroke="#222" stroke-width="1"/>
+<line x1="892.00" y1="312.00" x2="983.20" y2="312.00" stroke="#222" stroke-width="1"/>
+<line x1="967.20" y1="26.00" x2="967.20" y2="312.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="957.2" y="169.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 957.2 169.0)">5.5</text>
+<line x1="892.00" y1="312.00" x2="983.20" y2="312.00" stroke="#222" stroke-width="1"/>
+<line x1="892.00" y1="364.00" x2="983.20" y2="364.00" stroke="#222" stroke-width="1"/>
+<line x1="967.20" y1="312.00" x2="967.20" y2="364.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="957.2" y="338.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 957.2 338.0)">1</text>
+<line x1="892.00" y1="364.00" x2="983.20" y2="364.00" stroke="#222" stroke-width="1"/>
+<line x1="892.00" y1="650.00" x2="983.20" y2="650.00" stroke="#222" stroke-width="1"/>
+<line x1="967.20" y1="364.00" x2="967.20" y2="650.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="957.2" y="507.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 957.2 507.0)">5.5</text>
+<line x1="892.00" y1="26.00" x2="1045.60" y2="26.00" stroke="#222" stroke-width="1"/>
+<line x1="892.00" y1="650.00" x2="1045.60" y2="650.00" stroke="#222" stroke-width="1"/>
+<line x1="1029.60" y1="26.00" x2="1029.60" y2="650.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="1019.6" y="338.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 1019.6 338.0)">12</text>
+</svg>

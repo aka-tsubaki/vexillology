@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="892" height="596" viewBox="-14 -94 892 596">
+<defs><clipPath id="flag"><rect x="0.00" y="0.00" width="800" height="400.00"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1.8 L10,5 L0,8.2 z" fill="#222"/></marker></defs>
+<g clip-path="url(#flag)"><g transform="scale(8.000000)" stroke="#222" stroke-width="2.4" stroke-linejoin="miter">
+<rect x="0" y="0" width="100" height="50" fill="#f3caca" vector-effect="non-scaling-stroke"/>
+<path d="M41.5363,25.2157 A8.33,8.33 0 0 1 35.7904,21.1952 A8.33,8.33 0 0 0 42.3911,22.2112 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M42.3911,22.2112 A8.33,8.33 0 0 1 38.4856,16.3865 A8.33,8.33 0 0 0 44.2736,19.7184 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M44.2736,19.7184 A8.33,8.33 0 0 1 42.7359,12.8762 A8.33,8.33 0 0 0 46.9294,18.0740 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M46.9294,18.0740 A8.33,8.33 0 0 1 47.9673,11.1384 A8.33,8.33 0 0 0 50.0000,17.5000 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M50.0000,17.5000 A8.33,8.33 0 0 1 53.4732,11.4076 A8.33,8.33 0 0 0 53.0706,18.0740 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M53.0706,18.0740 A8.33,8.33 0 0 1 58.5100,13.6477 A8.33,8.33 0 0 0 55.7264,19.7184 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M55.7264,19.7184 A8.33,8.33 0 0 1 62.3975,17.5560 A8.33,8.33 0 0 0 57.6089,22.2112 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M57.6089,22.2112 A8.33,8.33 0 0 1 64.6107,22.6047 A8.33,8.33 0 0 0 58.4637,25.2157 z" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="41.5363,26.7843 34.5661,24.5698 41.8245,23.6739" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="41.8245,23.6739 36.1250,19.0911 43.2169,20.8776" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="43.2169,20.8776 39.5577,14.5454 45.5253,18.7732" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="45.5253,18.7732 44.4008,11.5467 48.4381,17.6447" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="48.4381,17.6447 50.0000,10.5000 51.5619,17.6447" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="51.5619,17.6447 55.5992,11.5467 54.4747,18.7732" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="54.4747,18.7732 60.4423,14.5454 56.7831,20.8776" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="56.7831,20.8776 63.8750,19.0911 58.1755,23.6739" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<polygon points="58.1755,23.6739 65.4339,24.5698 58.4637,26.7843" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<circle cx="50" cy="26" r="8.5" fill="#fdf5c7" vector-effect="non-scaling-stroke"/>
+<path d="M-1,25 C3,25 5,27 9,27 C13,27 15,25 19,25 C23,25 25,27 29,27 C33,27 35,25 39,25 C43.4,25 45.6,27 50,27 C54.4,27 56.6,25 61,25 C65,25 67,27 71,27 C75,27 77,25 81,25 C85,25 87,27 91,27 C95,27 97,25 101,25 V50 H-1 z" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<path d="M-1,29 C3,29 5,31 9,31 C13,31 15,29 19,29 C23,29 25,31 29,31 C33,31 35,29 39,29 C43.4,29 45.6,31 50,31 C54.4,31 56.6,29 61,29 C65,29 67,31 71,31 C75,31 77,29 81,29 C85,29 87,31 91,31 C95,31 97,29 101,29 V50 H-1 z" fill="#ccd1e0" vector-effect="non-scaling-stroke"/>
+<path d="M-1,33 C3,33 5,35 9,35 C13,35 15,33 19,33 C23,33 25,35 29,35 C33,35 35,33 39,33 C43.4,33 45.6,35 50,35 C54.4,35 56.6,33 61,33 C65,33 67,35 71,35 C75,35 77,33 81,33 C85,33 87,35 91,35 C95,35 97,33 101,33 V50 H-1 z" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<path d="M-1,37 C3,37 5,39 9,39 C13,39 15,37 19,37 C23,37 25,39 29,39 C33,39 35,37 39,37 C43.4,37 45.6,39 50,39 C54.4,39 56.6,37 61,37 C65,37 67,39 71,39 C75,39 77,37 81,37 C85,37 87,39 91,39 C95,39 97,37 101,37 V50 H-1 z" fill="#ccd1e0" vector-effect="non-scaling-stroke"/>
+<path d="M-1,41 C3,41 5,43 9,43 C13,43 15,41 19,41 C23,41 25,43 29,43 C33,43 35,41 39,41 C43.4,41 45.6,43 50,43 C54.4,43 56.6,41 61,41 C65,41 67,43 71,43 C75,43 77,41 81,41 C85,41 87,43 91,43 C95,43 97,41 101,41 V50 H-1 z" fill="#ffffff" vector-effect="non-scaling-stroke"/>
+<path d="M-1,45 C3,45 5,47 9,47 C13,47 15,45 19,45 C23,45 25,47 29,47 C33,47 35,45 39,45 C43.4,45 45.6,47 50,47 C54.4,47 56.6,45 61,45 C65,45 67,47 71,47 C75,47 77,45 81,45 C85,45 87,47 91,47 C95,47 97,45 101,45 V50 H-1 z" fill="#ccd1e0" vector-effect="non-scaling-stroke"/>
+</g></g>
+<rect width="800" height="400.00" fill="none" stroke="#222" stroke-width="2.4"/>
+<line x1="400.00" y1="-16.00" x2="400.00" y2="416.00" stroke="#222" stroke-width="1" stroke-dasharray="20 4 3 4"/>
+<line x1="0.00" y1="-8.00" x2="0.00" y2="-56.00" stroke="#222" stroke-width="1"/>
+<line x1="800.00" y1="-8.00" x2="800.00" y2="-56.00" stroke="#222" stroke-width="1"/>
+<line x1="0.00" y1="-40.00" x2="800.00" y2="-40.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="400.0" y="-50.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">100</text>
+<line x1="312.00" y1="368.00" x2="312.00" y2="488.00" stroke="#222" stroke-width="1"/>
+<line x1="488.00" y1="368.00" x2="488.00" y2="488.00" stroke="#222" stroke-width="1"/>
+<line x1="312.00" y1="472.00" x2="488.00" y2="472.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="400.0" y="462.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">22</text>
+<line x1="488.00" y1="368.00" x2="488.00" y2="488.00" stroke="#222" stroke-width="1"/>
+<line x1="648.00" y1="368.00" x2="648.00" y2="488.00" stroke="#222" stroke-width="1"/>
+<line x1="488.00" y1="472.00" x2="648.00" y2="472.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="568.0" y="462.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111">20</text>
+<line x1="808.00" y1="0.00" x2="864.00" y2="0.00" stroke="#222" stroke-width="1"/>
+<line x1="808.00" y1="400.00" x2="864.00" y2="400.00" stroke="#222" stroke-width="1"/>
+<line x1="848.00" y1="0.00" x2="848.00" y2="400.00" stroke="#222" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="838.0" y="200.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="30" fill="#111" transform="rotate(-90 838.0 200.0)">50</text>
+</svg>

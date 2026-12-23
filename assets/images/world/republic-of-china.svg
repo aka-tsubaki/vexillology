@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 120 80">
+<rect x="0" y="0" width="120" height="80" fill="#fe0000"/>
+<rect x="0" y="0" width="60" height="40" fill="#000095"/>
+<polygon points="30.0000,5.0000 25.9808,20.0000 34.0192,20.0000" fill="#ffffff"/>
+<polygon points="37.5000,7.0096 26.5192,17.9904 33.4808,22.0096" fill="#ffffff"/>
+<polygon points="42.9904,12.5000 27.9904,16.5192 32.0096,23.4808" fill="#ffffff"/>
+<polygon points="45.0000,20.0000 30.0000,15.9808 30.0000,24.0192" fill="#ffffff"/>
+<polygon points="42.9904,27.5000 32.0096,16.5192 27.9904,23.4808" fill="#ffffff"/>
+<polygon points="37.5000,32.9904 33.4808,17.9904 26.5192,22.0096" fill="#ffffff"/>
+<polygon points="30.0000,35.0000 34.0192,20.0000 25.9808,20.0000" fill="#ffffff"/>
+<polygon points="22.5000,32.9904 33.4808,22.0096 26.5192,17.9904" fill="#ffffff"/>
+<polygon points="17.0096,27.5000 32.0096,23.4808 27.9904,16.5192" fill="#ffffff"/>
+<polygon points="15.0000,20.0000 30.0000,24.0192 30.0000,15.9808" fill="#ffffff"/>
+<polygon points="17.0096,12.5000 27.9904,23.4808 32.0096,16.5192" fill="#ffffff"/>
+<polygon points="22.5000,7.0096 26.5192,22.0096 33.4808,17.9904" fill="#ffffff"/>
+<circle cx="30" cy="20" r="8.5" fill="#000095"/>
+<circle cx="30" cy="20" r="7.5" fill="#ffffff"/>
+</svg>

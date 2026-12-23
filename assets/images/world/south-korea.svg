@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 72 48">
+<rect x="0" y="0" width="72" height="48" fill="#ffffff"/>
+<circle cx="36" cy="24" r="12" fill="#cd2e3a"/>
+<path d="M-12,0 A12,12 0 0 0 12,0 A6,6 0 0 0 0,0 A6,6 0 0 1 -12,0 z" transform="rotate(33.6901 36 24) translate(36 24)" fill="#0047a0"/>
+<rect x="18" y="-6" width="2" height="12" transform="rotate(213.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="-6" width="2" height="12" transform="rotate(213.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="-6" width="2" height="12" transform="rotate(213.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="18" y="-6" width="2" height="5.5" transform="rotate(-33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="18" y="0.5" width="2" height="5.5" transform="rotate(-33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="-6" width="2" height="12" transform="rotate(-33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="-6" width="2" height="5.5" transform="rotate(-33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="0.5" width="2" height="5.5" transform="rotate(-33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="18" y="-6" width="2" height="12" transform="rotate(146.3099 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="-6" width="2" height="5.5" transform="rotate(146.3099 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="0.5" width="2" height="5.5" transform="rotate(146.3099 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="-6" width="2" height="12" transform="rotate(146.3099 36 24) translate(36 24)" fill="#000000"/>
+<rect x="18" y="-6" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="18" y="0.5" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="-6" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="21" y="0.5" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="-6" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+<rect x="24" y="0.5" width="2" height="5.5" transform="rotate(33.6901 36 24) translate(36 24)" fill="#000000"/>
+</svg>
